@@ -1,0 +1,5 @@
+city_name=input("What is the name of the city you grew up in?")
+print(city_name)
+pet_name=input("What is your pet name?")
+print(pet_name)
+print("your band name could be "+city_name+" "+pet_name)
